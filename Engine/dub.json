@@ -1,0 +1,13 @@
+{
+	"authors": [
+		"mike"
+	],
+	"copyright": "Copyright © 2025, mike",
+	"dependencies": {
+		"bindbc-sdl": "~>2.2.0"
+	},
+	"versions": ["SDL_TTF_3_2_2"],
+	"description": "A minimal D application.",
+	"license": "proprietary",
+	"name": "prog"
+}

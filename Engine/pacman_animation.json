@@ -1,0 +1,12 @@
+{
+  "frames": {
+    "normal": {
+      "indices": [0],
+      "frameDuration": 0.10
+    },
+    "powered_up": {
+      "indices": [0, 1, 2],
+      "frameDuration": 0.12
+    }
+  }
+}
